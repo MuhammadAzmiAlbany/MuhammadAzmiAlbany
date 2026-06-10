@@ -21,8 +21,8 @@ I am a **Junior Backend Developer** with a passion for building scalable and eff
 
 ### 📊 GitHub Stats
 
-![Azmi's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical)
+![Azmi's GitHub stats](https://github-readme-stats.vercel.app/api?username=MuhammadAzmiAlbany&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadAzmiAlbany&layout=compact&theme=radical)
 
 ---
 
